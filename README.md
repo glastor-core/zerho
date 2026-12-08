@@ -195,4 +195,5 @@ _If you find Zerho useful, please consider starring the repository and following
 
 ## Engineered by Glastor
 
-Built and maintained by **[Glastor](https://glastor.es)** (@glastor-core) — [glastor.es/recursos](https://glastor.es/recursos).
+Built and maintained by **[Glastor](https://glastor.es)** (@glastor-core) —
+[glastor.es/recursos](https://glastor.es/recursos).
