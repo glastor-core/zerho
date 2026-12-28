@@ -19,6 +19,8 @@ on:
 
 permissions:
   contents: write
+  id-token: write
+  attestations: write
 
 jobs:
   build-and-release:
@@ -58,6 +60,11 @@ jobs:
           cd dist-bin
           sha256sum * > checksums.txt
           cat checksums.txt
+
+      - name: Attest Build Provenance (SLSA / Sigstore)
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: dist-bin/zerho-*
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v3
